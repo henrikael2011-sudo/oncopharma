@@ -23,6 +23,7 @@ const NAV: [string, string, (m: Me) => boolean][] = [
   ['/care/jornada', 'Minha jornada', (m) => m.actor === 'patient' || m.scopes.includes('ver_jornada')],
   ['/care/medicamentos', 'Meus medicamentos', (m) => m.actor === 'patient' || m.scopes.includes('ver_medicamentos')],
   ['/care/ajuda', 'Preciso de ajuda', () => true],
+  ['/care/entenda', 'Entenda seu câncer', () => true],
   ['/care/cuidador', 'Cuidador e privacidade', (m) => m.actor === 'patient'],
   ['/care/preferencias', 'Preferências', (m) => m.actor === 'patient'],
 ];
@@ -45,8 +46,8 @@ const SIDE: [string, string, IconName, (m: Me) => boolean][] = [
   ['/care/equipe', 'Falar com a equipe', 'phone', () => true],
   ['/care/alertas', 'Alertas', 'bell', () => true],
 ];
-const MORE_ICON: Record<string, IconName> = { '/care/jornada': 'heartPulse', '/care/ajuda': 'siren', '/care/cuidador': 'family', '/care/preferencias': 'user' };
-const CRUMB: Record<string, string> = { '/care': 'Início', '/care/sintoma': 'Sintomas e febre', '/care/medicamentos': 'Medicação do dia', '/care/equipe': 'Falar com a equipe', '/care/alertas': 'Alertas', '/care/jornada': 'Minha jornada', '/care/ajuda': 'Preciso de ajuda', '/care/cuidador': 'Cuidador e privacidade', '/care/preferencias': 'Preferências' };
+const MORE_ICON: Record<string, IconName> = { '/care/jornada': 'heartPulse', '/care/ajuda': 'siren', '/care/entenda': 'notebook', '/care/cuidador': 'family', '/care/preferencias': 'user' };
+const CRUMB: Record<string, string> = { '/care': 'Início', '/care/sintoma': 'Sintomas e febre', '/care/medicamentos': 'Medicação do dia', '/care/equipe': 'Falar com a equipe', '/care/alertas': 'Alertas', '/care/jornada': 'Minha jornada', '/care/ajuda': 'Preciso de ajuda', '/care/entenda': 'Entenda seu câncer', '/care/cuidador': 'Cuidador e privacidade', '/care/preferencias': 'Preferências' };
 type TopInfo = { cycle: string | null; caregiver: string | null };
 function useTopInfo(me: Me | null): TopInfo {
   const [t, setT] = useState<TopInfo>({ cycle: null, caregiver: null });

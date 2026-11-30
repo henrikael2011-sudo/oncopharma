@@ -86,6 +86,7 @@ export function CareHome() {
     <nav aria-label="Mais opções" className="cm-more">
       {(me.actor === 'patient' || me.scopes.includes('ver_jornada')) && <Link href="/care/jornada"><Tile name="heartPulse" />Minha jornada</Link>}
       <Link href="/care/ajuda"><Tile name="siren" />Preciso de ajuda</Link>
+      <Link href="/care/entenda"><Tile name="notebook" />Entenda seu câncer</Link>
       {me.actor === 'patient' && <Link href="/care/cuidador"><Tile name="family" />Cuidador e privacidade</Link>}
       {me.actor === 'patient' && <Link href="/care/preferencias"><Tile name="user" />Preferências</Link>}
     </nav>
