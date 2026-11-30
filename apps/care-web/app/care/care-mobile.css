@@ -201,3 +201,18 @@
 .cm-msg.is-team{background:var(--cm-white);border-color:var(--cm-line);justify-self:start}
 .cm-msg p{margin:4px 0 0}
 .cm-msg-form select{width:100%;padding:12px;border:1px solid var(--cm-line);border-radius:10px;font:inherit;background:var(--cm-white)}
+/* M26 — Entenda seu câncer (cards educativos; rascunho). Letra grande, alto contraste, botões ≥64px, só var(). */
+.cm-edu-labels{display:grid;gap:6px}
+.cm-edu-status{justify-self:start;background:var(--cm-gold-pill);color:var(--cm-gold-ink-strong);border:1.5px solid var(--cm-gold-deep);font-weight:800;font-size:15px;padding:6px 12px;border-radius:999px}
+.cm-edu-disc{margin:0;font-size:16px;font-weight:700;color:var(--cm-green-900)}
+.care-page .cm-edu-lead{font-size:18px;color:var(--cm-green-900)}
+.cm-edu-list{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+.cm-edu-btn{display:flex;align-items:center;gap:14px;min-height:72px;padding:12px 16px;border-radius:18px;background:var(--cm-white);border:2px solid var(--cm-line);text-decoration:none;font-weight:800;font-size:20px;color:var(--cm-green-900);box-shadow:0 6px 20px -14px rgba(8,64,47,.3)}
+.cm-edu-btn:focus-visible,.cm-edu-back:focus-visible{outline:3px solid var(--cm-gold-deep);outline-offset:2px}
+.cm-edu-go{margin-left:auto;font-size:30px;color:var(--cm-gold-deep)}
+.cm-edu-card{display:grid;gap:14px}
+.cm-edu-back{display:inline-flex;align-items:center;min-height:56px;font-size:18px;font-weight:800;color:var(--cm-green-800)}
+.care-page .cm-edu-card .cm-edu-text{font-size:19px;line-height:1.5;color:var(--cm-green-900);margin:0 0 10px}
+.cm-edu-signs{margin:0 0 10px;padding-left:22px;display:grid;gap:8px;font-size:19px;line-height:1.45;color:var(--cm-green-900)}
+.care-page .cm-edu-src{min-height:64px;margin-top:10px;font-size:17px;text-align:center}
+.care-page .cm-edu-card .btn-danger,.care-page .cm-edu-card .care-urgent .btn-primary{margin-top:10px}
